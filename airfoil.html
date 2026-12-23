@@ -1,0 +1,76 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Endurance-Focused Airfoil Design for a Boeing 737 Wing | John Santana Mercedes</title>
+<meta name="description" content="Redesigned the four airfoil sections of a Boeing 737 wing (root, two midspan, outboard) to raise lift-to-drag ratio, the measure of endurance for a jet aircraft.">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="John Santana Mercedes | Engineering Portfolio">
+<meta property="og:title" content="Endurance-Focused Airfoil Design for a Boeing 737 Wing | John Santana Mercedes">
+<meta property="og:description" content="Redesigned the four airfoil sections of a Boeing 737 wing (root, two midspan, outboard) to raise lift-to-drag ratio, the measure of endurance for a jet aircraft.">
+<meta property="og:url" content="https://johnsm-eng.github.io/portfolio/airfoil.html">
+<meta property="og:image" content="https://johnsm-eng.github.io/portfolio/assets/images/airfoil-thumb.jpg">
+<meta property="og:image:alt" content="Velocity contour around a wing section">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="canonical" href="https://johnsm-eng.github.io/portfolio/airfoil.html">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin><link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Space+Grotesk:wght@500;700&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="assets/css/style.css?v=4ac9e229">
+</head>
+<body>
+<header class="top"><div class="wrap">
+<a class="brand" href="index.html" title="Home"><span class="home"><svg aria-hidden="true" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M3 10.5 12 3l9 7.5"/><path d="M5 9.5V21h5v-6h4v6h5V9.5"/></svg></span>John Santana Mercedes</a>
+<nav aria-label="Main">
+<a href="index.html#experience">Experience</a>
+<a href="index.html#projects">Projects</a>
+<a href="index.html#development">Development</a>
+<a href="index.html#skills">Skills</a>
+<a href="index.html#papers">Papers</a>
+<a href="index.html#education">Education</a>
+<a href="assets/documents/John_Santana_Mercedes_Resume.pdf">Resume</a>
+<a class="gh" href="https://www.linkedin.com/in/john-santana-mercedes-6b061724b/">LinkedIn ↗</a>
+</nav>
+</div></header>
+<main class="wrap">
+ <a class="back" href="index.html#projects">← Back to all projects</a>
+ <section class="phero">
+ <div class="t">
+ <p class="meta mono"><span class="when">Fall 2026</span> · ME 572 Aerodynamic Design · CCNY · With Diandre Smith</p>
+ <h1>Endurance-Focused Airfoil Design for a Boeing 737 Wing</h1>
+ <p class="lead">Redesigned the four airfoil sections of a Boeing 737 wing (root, two midspan, outboard) to raise lift-to-drag ratio, the measure of endurance for a jet aircraft.</p>
+ <div class="btns"><a class="btn solid" href="assets/documents/airfoil-presentation.pdf">Presentation (PDF)</a></div>
+ </div>
+ <div class="pic"><img src="assets/images/airfoil-thumb.jpg" alt="Velocity contour around a wing section"></div>
+ </section>
+ <div class="layout">
+ <nav class="side" aria-label="On this page"><span class="h">On this page</span>
+ <a href="#overview" class="on">At a glance</a><a href="#role">My role</a><a href="#objective">Objective</a><a href="#design">Design method</a><a href="#cfd">CFD setup</a><a href="#results">Results</a><a href="#limits">Limitations</a><a href="#gallery">Gallery</a><a href="#files">Files</a></nav>
+ <div class="content">
+ <section id="overview"><h2>At a glance</h2>
+ <table class="spec"><tbody>
+ <tr><th scope="row">When</th><td>Fall 2026</td></tr>
+ <tr><th scope="row">Course or program</th><td>ME 572 Aerodynamic Design · CCNY</td></tr>
+ <tr><th scope="row">Team</th><td>With Diandre Smith</td></tr>
+ <tr><th scope="row">Tools and methods</th><td>ANSYS Fluent, CFD, Airfoil design</td></tr>
+ </tbody></table>
+ <div class="kn"><div><b>4</b><span>Wing sections redesigned</span></div><div><b>16</b><span>ANSYS Fluent cases run</span></div><div><b>2.63 → 9.08</b><span>Root section lift-to-drag at 0°</span></div><div><b>10.6 → 20.8</b><span>Second midspan lift-to-drag at 0°</span></div></div></section>
+ <section id="role"><h2>My role</h2><p>Diandre Smith and I split the work by wing section. I owned the design method and sections A and B, and oversaw C and D.</p><ul><li>Developed the thickness and camber scaling method used for all four new airfoils.</li><li>Ran the Boeing baseline and new designs for sections A and B at 0° and 2°, and reviewed Diandre’s runs for C and D.</li><li>Wrote the Python code that rebuilt the airfoil surfaces, and built the Excel workbook behind the lift-to-drag charts.</li><li>Compiled all plots and coefficients, managed the references and compiled the final report.</li><li>Wrote the methods and assumptions, results, discussion and drawbacks sections of the presentation.</li></ul><p>Diandre ran the Boeing and new designs for C and D at 0° and 2° and produced the pressure and velocity contours and the lift and drag coefficients for those sections.</p></section>
+<section id="objective"><h2>Objective</h2><p>A Boeing 737 burns fuel in proportion to the drag it has to overcome, and a jet’s endurance is highest when its lift-to-drag ratio (Cl/Cd) is highest. The goal of this ME 572 project, done with Diandre Smith, was to raise Cl/Cd at four sections of the 737 wing: the root (A), two midspan sections (B and C) and an outboard section (D).</p><p>The target was a better Cl/Cd than Boeing’s baseline at every section and at both 0° and 2° angle of attack.</p><ul><li>Freestream velocity of 240 m/s, slightly above the 737’s typical cruise speed (about Mach 0.7 at sea level)</li><li>Sea-level air at a constant 1.225 kg/m³</li><li>Sections modeled at 1/10 scale with chords of 630, 440, 285 and 125 mm, giving Reynolds numbers from about 1.0×10⁷ down to 2.0×10⁶</li><li>Chord length and x-coordinates of every original airfoil kept unchanged</li></ul></section>
+<section id="design"><h2>Design method</h2><p>Following thin airfoil theory, lift is driven mainly by the camber line and drag mainly by thickness. Each baseline airfoil from the Airfoil Tools database was split into a camber line and a thickness distribution, the two were scaled independently, and the surfaces were rebuilt with a Python script.</p><p>Thickness was reduced by a factor of 0.75 on the root (the thickest section, with the most drag to remove) and 0.85 on the other three. Camber was scaled by 1.5 to raise lift. The root was an exception: its camber was only 0.3% of the chord, so scaling it would do nothing, and the camber line of section C was used instead. A small kink near 45% chord on section C, inherited from the original coordinates, was smoothed with a spline.</p><div class="tw"><table class="data"><caption>Boeing baseline → new design</caption><thead><tr><th scope="col">Section</th><th scope="col">Chord</th><th scope="col">Thickness (% chord)</th><th scope="col">Camber (% chord)</th></tr></thead><tbody><tr><td>A: Root</td><td>630 mm</td><td>15.4 → 11.5</td><td>0.3 → 1.4</td></tr><tr><td>B: Midspan 1</td><td>440 mm</td><td>12.5 → 10.7</td><td>0.8 → 1.1</td></tr><tr><td>C: Midspan 2</td><td>285 mm</td><td>10.0 → 8.4</td><td>1.4 → 2.2</td></tr><tr><td>D: Outboard</td><td>125 mm</td><td>10.8 → 9.2</td><td>1.6 → 2.3</td></tr></tbody></table></div></section>
+<section id="cfd"><h2>CFD setup</h2><p>All 16 cases (four sections, baseline and new design, at 0° and 2°) were run in ANSYS Fluent as 2D, steady, viscous simulations using the k-ω SST turbulence model, with identical settings so any difference comes from geometry alone.</p><ul><li>Rectangular domain extending 10 chords upstream, above and below, and 20 chords downstream</li><li>Velocity inlet at 240 m/s, pressure outlet at 0 Pa gauge, no-slip airfoil wall</li><li>Angle of attack set by rotating the freestream (at 2°: Vx = 239.854 m/s, Vy = 8.376 m/s), with lift and drag directions rotated to match</li><li>Element size of 0.1c; finer meshes could not be generated</li><li>Results checked for converged monitors, consistent forces and physically sensible contours. One outlier traced to pressure-only drag was re-run with total drag.</li></ul></section>
+<section id="results"><h2>Results</h2><p>The new design beat Boeing’s baseline Cl/Cd in all eight cases. The root started lowest and improved the most in relative terms; section C had the largest absolute gain at 0°; section B improved the least.</p><div class="tw"><table class="data"><caption>Lift-to-drag ratio, Cl/Cd</caption><thead><tr><th scope="col">Section</th><th scope="col">Boeing 0°</th><th scope="col">New 0°</th><th scope="col">Boeing 2°</th><th scope="col">New 2°</th></tr></thead><tbody><tr><td>A: Root</td><td>2.63</td><td><strong>9.08</strong></td><td>3.36</td><td><strong>8.04</strong></td></tr><tr><td>B: Midspan 1</td><td>5.46</td><td><strong>7.32</strong></td><td>5.82</td><td><strong>7.39</strong></td></tr><tr><td>C: Midspan 2</td><td>10.6</td><td><strong>20.8</strong></td><td>10.5</td><td><strong>14.5</strong></td></tr><tr><td>D: Outboard</td><td>10.0</td><td><strong>17.4</strong></td><td>10.2</td><td><strong>13.6</strong></td></tr></tbody></table></div><div class="tw"><table class="data"><caption>Lift and drag coefficients</caption><thead><tr><th scope="col">Section</th><th scope="col">Angle</th><th scope="col">Boeing Cl</th><th scope="col">Boeing Cd</th><th scope="col">New Cl</th><th scope="col">New Cd</th></tr></thead><tbody><tr><td>A</td><td>0°</td><td>0.099</td><td>0.0377</td><td>0.233</td><td>0.0257</td></tr><tr><td>A</td><td>2°</td><td>0.143</td><td>0.0427</td><td>0.269</td><td>0.0334</td></tr><tr><td>B</td><td>0°</td><td>0.128</td><td>0.0235</td><td>0.156</td><td>0.0213</td></tr><tr><td>B</td><td>2°</td><td>0.171</td><td>0.0293</td><td>0.204</td><td>0.0276</td></tr><tr><td>C</td><td>0°</td><td>0.119</td><td>0.0112</td><td>0.198</td><td>0.0095</td></tr><tr><td>C</td><td>2°</td><td>0.161</td><td>0.0154</td><td>0.236</td><td>0.0163</td></tr><tr><td>D</td><td>0°</td><td>0.115</td><td>0.0116</td><td>0.171</td><td>0.0098</td></tr><tr><td>D</td><td>2°</td><td>0.164</td><td>0.0161</td><td>0.213</td><td>0.0157</td></tr></tbody></table></div><p>Lift rose in every case, as expected from the added camber, and drag fell at 0° for all sections. At 2°, drag fell for A, B and D but rose for C, so the 2° gains for C and D came mainly from extra lift.</p><p>The pressure and velocity contours tell the same story. On the root at 0°, the new design lowered the nose pressure from 15.6 to 13.0 kPa while keeping the same upper-surface suction. On sections C and D, the new designs showed stronger suction and faster flow over the upper surface, which is where the extra lift comes from.</p></section>
+<section id="limits"><h2>Limitations</h2><ul><li>The flow was treated as 2D and incompressible. At Mach 0.7, compressibility, shock waves and wave drag matter but were not captured; a compressible cruise case at 35,000 ft did not converge.</li><li>The mesh was coarse with no inflation layers and no convergence study, so absolute coefficients, especially drag, are unreliable. The results are valid as comparisons between designs run under identical conditions.</li><li>Thinner airfoils leave less room for the wing spar and fuel, and the extra camber adds nose-down pitching moment. Neither structure nor pitching moment was analyzed.</li><li>Only 0° and 2° were simulated, so stall was not assessed. The stronger suction peaks on the new designs may raise the risk of flow separation at higher angles.</li></ul></section>
+ <section id="gallery"><h2>Gallery</h2><div class="gal"><button type="button" data-src="assets/images/airfoil-1.jpg" data-cap="Lift-to-drag ratio for the four wing sections: Boeing versus our design at 0° and 2°"><div class="im"><img src="assets/images/airfoil-1.jpg" alt="Lift-to-drag ratio for the four wing sections: Boeing versus our design at 0° and 2°" loading="lazy"></div><span class="cap">Lift-to-drag ratio for the four wing sections: Boeing versus our design at 0° and 2°</span></button><button type="button" data-src="assets/images/airfoil-2.jpg" data-cap="Lift-to-drag ratio versus angle of attack for all eight airfoils"><div class="im"><img src="assets/images/airfoil-2.jpg" alt="Lift-to-drag ratio versus angle of attack for all eight airfoils" loading="lazy"></div><span class="cap">Lift-to-drag ratio versus angle of attack for all eight airfoils</span></button></div></section>
+ <section id="files"><h2>Files</h2><div class="files"><a href="assets/documents/airfoil-presentation.pdf">Presentation<span>PDF →</span></a></div></section>
+ </div>
+ </div>
+ <div class="pn"><a href="antenna.html"><small>← Newer project</small><strong>24 GHz Wearable Patch Antenna Array</strong></a><a class="next" href="shock.html"><small>Older project →</small><strong>High-Speed Imaging of Shock–Water Droplet Interactions</strong></a></div>
+ </main>
+ <div class="lb" role="dialog" aria-modal="true" aria-label="Image viewer"><button class="x" type="button" aria-label="Close">✕</button><button class="pv" type="button" aria-label="Previous image">‹</button><figure><img alt=""><figcaption></figcaption></figure><button class="nx" type="button" aria-label="Next image">›</button></div>
+ <footer><div class="wrap">
+<div class="fmeta"><p>John Santana Mercedes · Mechanical Engineering, The City College of New York</p><p class="updated">Last updated: December 2026</p></div>
+<div class="btns"><a class="btn" href="assets/documents/John_Santana_Mercedes_Resume.pdf">Resume (PDF)</a><a class="btn solid" href="https://www.linkedin.com/in/john-santana-mercedes-6b061724b/">LinkedIn ↗</a></div>
+</div></footer>
+<script src="assets/js/site.js?v=4ac9e229"></script>
+</body>
+</html>

@@ -1,0 +1,75 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Static, Buckling and Drop Analysis of a Bicycle | John Santana Mercedes</title>
+<meta name="description" content="Used SolidWorks Simulation to check whether a bicycle’s pedals, seat, handlebars, sprocket and frame would survive realistic riding loads.">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="John Santana Mercedes | Engineering Portfolio">
+<meta property="og:title" content="Static, Buckling and Drop Analysis of a Bicycle | John Santana Mercedes">
+<meta property="og:description" content="Used SolidWorks Simulation to check whether a bicycle’s pedals, seat, handlebars, sprocket and frame would survive realistic riding loads.">
+<meta property="og:url" content="https://johnsm-eng.github.io/portfolio/me371.html">
+<meta property="og:image" content="https://johnsm-eng.github.io/portfolio/assets/images/me371-1.jpg">
+<meta property="og:image:alt" content="Stress plot of the bicycle frame">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="canonical" href="https://johnsm-eng.github.io/portfolio/me371.html">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin><link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Space+Grotesk:wght@500;700&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="assets/css/style.css?v=4ac9e229">
+</head>
+<body>
+<header class="top"><div class="wrap">
+<a class="brand" href="index.html" title="Home"><span class="home"><svg aria-hidden="true" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M3 10.5 12 3l9 7.5"/><path d="M5 9.5V21h5v-6h4v6h5V9.5"/></svg></span>John Santana Mercedes</a>
+<nav aria-label="Main">
+<a href="index.html#experience">Experience</a>
+<a href="index.html#projects">Projects</a>
+<a href="index.html#development">Development</a>
+<a href="index.html#skills">Skills</a>
+<a href="index.html#papers">Papers</a>
+<a href="index.html#education">Education</a>
+<a href="assets/documents/John_Santana_Mercedes_Resume.pdf">Resume</a>
+<a class="gh" href="https://www.linkedin.com/in/john-santana-mercedes-6b061724b/">LinkedIn ↗</a>
+</nav>
+</div></header>
+<main class="wrap">
+ <a class="back" href="index.html#projects">← Back to all projects</a>
+ <section class="phero">
+ <div class="t">
+ <p class="meta mono"><span class="when">Spring 2025</span> · ME 371 Computer-Aided Design · CCNY · Individual</p>
+ <h1>Static, Buckling and Drop Analysis of a Bicycle</h1>
+ <p class="lead">Used SolidWorks Simulation to check whether a bicycle’s pedals, seat, handlebars, sprocket and frame would survive realistic riding loads.</p>
+ 
+ </div>
+ <div class="pic"><img src="assets/images/me371-1.jpg" alt="Stress plot of the bicycle frame"></div>
+ </section>
+ <div class="layout">
+ <nav class="side" aria-label="On this page"><span class="h">On this page</span>
+ <a href="#overview" class="on">At a glance</a><a href="#objective">Objective</a><a href="#method">Method</a><a href="#results">Results</a><a href="#discussion">Discussion</a><a href="#next">Improvements</a><a href="#gallery">Gallery</a></nav>
+ <div class="content">
+ <section id="overview"><h2>At a glance</h2>
+ <table class="spec"><tbody>
+ <tr><th scope="row">When</th><td>Spring 2025</td></tr>
+ <tr><th scope="row">Course or program</th><td>ME 371 Computer-Aided Design · CCNY</td></tr>
+ <tr><th scope="row">Team</th><td>Individual</td></tr>
+ <tr><th scope="row">Tools and methods</th><td>SolidWorks, SolidWorks Simulation, FEA, MATLAB</td></tr>
+ </tbody></table>
+ <div class="kn"><div><b>5</b><span>Components analyzed</span></div><div><b>12.7–24.4%</b><span>FEA vs. hand-calculation difference on the frame</span></div><div><b>3</b><span>Materials: 7075 Al, 6061 Al, steel</span></div></div></section>
+ <section id="objective"><h2>Objective</h2><p>For this ME 371 Computer-Aided Design final project, I used finite element analysis in SolidWorks to check whether a bicycle’s key components would survive the loads of normal riding: body weight, pedaling and ground contact. The pedal, seat, handlebar, sprocket and frame were analyzed because they carry the rider’s inputs or hold the bike together.</p><p>Load values came from published sources on real bicycles, so the models were realistic in size, material and loading.</p></section>
+<section id="method"><h2>Method</h2><ul><li><strong>Static studies</strong> gave von Mises stress, displacement and factor of safety (yield strength ÷ maximum FEA stress) for each component.</li><li><strong>Buckling studies</strong> on the slender handlebar and frame gave the buckling load factor and buckling load.</li><li><strong>Materials:</strong> 7075 aluminum (pedal, handlebar), 6061 aluminum (frame) and steel (seat, sprocket).</li><li><strong>Validation:</strong> hand calculations of frame stress, compared with FEA as a percent error.</li></ul><p>A wheel drop test and fork studies were planned, but SolidWorks could not mesh those geometries.</p></section>
+<section id="results"><h2>Results</h2><div class="tw"><table class="data"><caption>Static studies</caption><thead><tr><th scope="col">Component</th><th scope="col">Material</th><th scope="col">Load</th><th scope="col">Max stress</th><th scope="col">Factor of safety</th></tr></thead><tbody><tr><td>Pedal</td><td>7075 Al</td><td>100 / 200 / 450 N</td><td>123 / 246 / 568 MPa</td><td>4.11 / 2.05 / 0.89</td></tr><tr><td>Seat</td><td>Steel</td><td>1000 / 1400 / 1500 N</td><td>442 / 619 / 663 MPa</td><td>1.40 / 1.00 / 0.94</td></tr><tr><td>Handlebar</td><td>7075 Al</td><td>300 / 500 / 5375 N</td><td>28.3 / 47.1 / 506 MPa</td><td>17.8 / 10.7 / 1.00</td></tr><tr><td>Frame</td><td>6061 Al</td><td>1000 / 1200 / 1250 N</td><td>39.2 / 52.6 / 55.9 MPa</td><td>1.41 / 1.05 / 0.99</td></tr><tr><td>Sprocket</td><td>Steel</td><td>500 / 650 / 700 N</td><td>478 / 620 / 667 MPa</td><td>1.30 / 1.00 / 0.93</td></tr></tbody></table></div><div class="tw"><table class="data"><caption>Buckling studies</caption><thead><tr><th scope="col">Component</th><th scope="col">Buckling load</th><th scope="col">Buckling load factor</th></tr></thead><tbody><tr><td>Handlebar</td><td>9,750 N</td><td>32.5 at 300 N, 1.81 at 5,375 N</td></tr><tr><td>Frame</td><td>91,800 N</td><td>91.8 at 1,000 N, 73.5 at 1,250 N</td></tr></tbody></table></div><div class="tw"><table class="data"><caption>Frame validation</caption><thead><tr><th scope="col">Load</th><th scope="col">FEA stress</th><th scope="col">Hand calculation</th><th scope="col">Difference</th></tr></thead><tbody><tr><td>1000 N</td><td>39.2 MPa</td><td>44.9 MPa</td><td>12.7%</td></tr><tr><td>1200 N</td><td>52.6 MPa</td><td>67.6 MPa</td><td>22.2%</td></tr><tr><td>1250 N</td><td>55.9 MPa</td><td>73.5 MPa</td><td>24.4%</td></tr></tbody></table></div></section>
+<section id="discussion"><h2>Discussion</h2><ul><li><strong>Pedals</strong> held nearly 400 N before failing, about double the ~200 N average pedaling force.</li><li><strong>Seat</strong> held up to 1,400 N, above the 1,112–1,334 N that typical seats are rated for.</li><li><strong>Handlebars</strong> withstood well over the 1,000 N they need to resist.</li><li><strong>Frame</strong> stayed below yield up to 1,250 N, so it would not deform permanently in normal riding, though it is not built for racing.</li><li><strong>Sprocket</strong> was the one weak point. It reached yield at about 650 N, far below the 1–4 kN chain forces a rear sprocket can see, so it needs a stronger material or new geometry.</li></ul><p>The gap between FEA and hand calculations most likely comes from simplified loading assumptions in the hand calculations, but the values are close enough to support the simulation.</p></section>
+<section id="next"><h2>Improvements</h2><ul><li>Redesign the sprocket or move it to a stronger material.</li><li>Reduce weight with carbon fiber or titanium and by optimizing tube thickness and cross-sections.</li><li>Complete the wheel drop test and fork studies with finer mesh control, simpler CAD geometry, or ANSYS.</li></ul></section>
+ <section id="gallery"><h2>Gallery</h2><div class="gal"><button type="button" data-src="assets/images/me371-1.jpg" data-cap="Stress plot of the bicycle frame"><div class="im"><img src="assets/images/me371-1.jpg" alt="Stress plot of the bicycle frame" loading="lazy"></div><span class="cap">Stress plot of the bicycle frame</span></button><button type="button" data-src="assets/images/me371-2.jpg" data-cap="Frame under a higher load"><div class="im"><img src="assets/images/me371-2.jpg" alt="Frame under a higher load" loading="lazy"></div><span class="cap">Frame under a higher load</span></button><button type="button" data-src="assets/images/me371-3.jpg" data-cap="Frame buckling study"><div class="im"><img src="assets/images/me371-3.jpg" alt="Frame buckling study" loading="lazy"></div><span class="cap">Frame buckling study</span></button><button type="button" data-src="assets/images/me371-4.jpg" data-cap="Seat and seatpost under load"><div class="im"><img src="assets/images/me371-4.jpg" alt="Seat and seatpost under load" loading="lazy"></div><span class="cap">Seat and seatpost under load</span></button><button type="button" data-src="assets/images/me371-5.jpg" data-cap="Seat at the highest load"><div class="im"><img src="assets/images/me371-5.jpg" alt="Seat at the highest load" loading="lazy"></div><span class="cap">Seat at the highest load</span></button><button type="button" data-src="assets/images/me371-6.jpg" data-cap="Handlebar static study"><div class="im"><img src="assets/images/me371-6.jpg" alt="Handlebar static study" loading="lazy"></div><span class="cap">Handlebar static study</span></button><button type="button" data-src="assets/images/me371-7.jpg" data-cap="Handlebar buckling study"><div class="im"><img src="assets/images/me371-7.jpg" alt="Handlebar buckling study" loading="lazy"></div><span class="cap">Handlebar buckling study</span></button><button type="button" data-src="assets/images/me371-8.jpg" data-cap="Pedal static study"><div class="im"><img src="assets/images/me371-8.jpg" alt="Pedal static study" loading="lazy"></div><span class="cap">Pedal static study</span></button><button type="button" data-src="assets/images/me371-9.jpg" data-cap="Sprocket static study"><div class="im"><img src="assets/images/me371-9.jpg" alt="Sprocket static study" loading="lazy"></div><span class="cap">Sprocket static study</span></button><button type="button" data-src="assets/images/me371-10.jpg" data-cap="Sprocket at the highest load"><div class="im"><img src="assets/images/me371-10.jpg" alt="Sprocket at the highest load" loading="lazy"></div><span class="cap">Sprocket at the highest load</span></button></div></section>
+ 
+ </div>
+ </div>
+ <div class="pn"><a href="me356.html"><small>← Newer project</small><strong>Inviscid Flow Analysis of a NACA 0012 Airfoil</strong></a><a class="next" href="crsp.html"><small>Older project →</small><strong>IR Spectroscopy of Essential Oils from Plant Samples</strong></a></div>
+ </main>
+ <div class="lb" role="dialog" aria-modal="true" aria-label="Image viewer"><button class="x" type="button" aria-label="Close">✕</button><button class="pv" type="button" aria-label="Previous image">‹</button><figure><img alt=""><figcaption></figcaption></figure><button class="nx" type="button" aria-label="Next image">›</button></div>
+ <footer><div class="wrap">
+<div class="fmeta"><p>John Santana Mercedes · Mechanical Engineering, The City College of New York</p><p class="updated">Last updated: December 2026</p></div>
+<div class="btns"><a class="btn" href="assets/documents/John_Santana_Mercedes_Resume.pdf">Resume (PDF)</a><a class="btn solid" href="https://www.linkedin.com/in/john-santana-mercedes-6b061724b/">LinkedIn ↗</a></div>
+</div></footer>
+<script src="assets/js/site.js?v=4ac9e229"></script>
+</body>
+</html>

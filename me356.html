@@ -1,0 +1,74 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Inviscid Flow Analysis of a NACA 0012 Airfoil | John Santana Mercedes</title>
+<meta name="description" content="Modeled inviscid, incompressible flow over a NACA 0012 airfoil to see how angle of attack changes pressure, velocity and lift.">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="John Santana Mercedes | Engineering Portfolio">
+<meta property="og:title" content="Inviscid Flow Analysis of a NACA 0012 Airfoil | John Santana Mercedes">
+<meta property="og:description" content="Modeled inviscid, incompressible flow over a NACA 0012 airfoil to see how angle of attack changes pressure, velocity and lift.">
+<meta property="og:url" content="https://johnsm-eng.github.io/portfolio/me356.html">
+<meta property="og:image" content="https://johnsm-eng.github.io/portfolio/assets/images/me356-1.jpg">
+<meta property="og:image:alt" content="Pressure contour over the NACA 0012">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="canonical" href="https://johnsm-eng.github.io/portfolio/me356.html">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin><link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Space+Grotesk:wght@500;700&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="assets/css/style.css?v=4ac9e229">
+</head>
+<body>
+<header class="top"><div class="wrap">
+<a class="brand" href="index.html" title="Home"><span class="home"><svg aria-hidden="true" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M3 10.5 12 3l9 7.5"/><path d="M5 9.5V21h5v-6h4v6h5V9.5"/></svg></span>John Santana Mercedes</a>
+<nav aria-label="Main">
+<a href="index.html#experience">Experience</a>
+<a href="index.html#projects">Projects</a>
+<a href="index.html#development">Development</a>
+<a href="index.html#skills">Skills</a>
+<a href="index.html#papers">Papers</a>
+<a href="index.html#education">Education</a>
+<a href="assets/documents/John_Santana_Mercedes_Resume.pdf">Resume</a>
+<a class="gh" href="https://www.linkedin.com/in/john-santana-mercedes-6b061724b/">LinkedIn ↗</a>
+</nav>
+</div></header>
+<main class="wrap">
+ <a class="back" href="index.html#projects">← Back to all projects</a>
+ <section class="phero">
+ <div class="t">
+ <p class="meta mono"><span class="when">Spring 2025</span> · ME 356 Fluid Mechanics · CCNY · Individual</p>
+ <h1>Inviscid Flow Analysis of a NACA 0012 Airfoil</h1>
+ <p class="lead">Modeled inviscid, incompressible flow over a NACA 0012 airfoil to see how angle of attack changes pressure, velocity and lift.</p>
+ 
+ </div>
+ <div class="pic"><img src="assets/images/me356-1.jpg" alt="Pressure contour over the NACA 0012"></div>
+ </section>
+ <div class="layout">
+ <nav class="side" aria-label="On this page"><span class="h">On this page</span>
+ <a href="#overview" class="on">At a glance</a><a href="#objective">Objective</a><a href="#setup">Setup</a><a href="#results">Results</a><a href="#conclusion">Conclusion</a><a href="#gallery">Gallery</a></nav>
+ <div class="content">
+ <section id="overview"><h2>At a glance</h2>
+ <table class="spec"><tbody>
+ <tr><th scope="row">When</th><td>Spring 2025</td></tr>
+ <tr><th scope="row">Course or program</th><td>ME 356 Fluid Mechanics · CCNY</td></tr>
+ <tr><th scope="row">Team</th><td>Individual</td></tr>
+ <tr><th scope="row">Tools and methods</th><td>ANSYS Fluent, CFD</td></tr>
+ </tbody></table>
+ <div class="kn"><div><b>0.068</b><span>Lift coefficient at 1°</span></div><div><b>0.881</b><span>Lift coefficient at 11°</span></div><div><b>1.2 m/s</b><span>Inlet velocity</span></div></div></section>
+ <section id="objective"><h2>Objective</h2><p>This ME 356 Fluid Mechanics project used an inviscid, incompressible model of flow over a NACA 0012 airfoil to compare pressure distribution, streamlines and aerodynamic forces at a low and a high angle of attack. The NACA 0012 was chosen because it is symmetric and well documented.</p><p>Removing viscosity isolates the pressure-driven part of lift. In theory an inviscid model predicts near-zero drag, while lift at a nonzero angle is still well predicted.</p></section>
+<section id="setup"><h2>Setup</h2><ul><li>2D domain around the airfoil with about 15,000 mesh elements</li><li>Governed by the steady, 2D incompressible Euler equations</li><li>Velocity inlet at 1.2 m/s, tilted to set the angle: (1.1998, 0.0209) m/s at 1° and (1.1779, 0.2290) m/s at 11°</li><li>Pressure outlet at 0 Pa gauge, symmetry conditions on the top and bottom boundaries, and a slip wall on the airfoil</li><li>Pressure-based solver with the energy equation off and SIMPLE pressure-velocity coupling; first-order upwind schemes to converge, then second-order for final values</li></ul></section>
+<section id="results"><h2>Results</h2><div class="tw"><table class="data"><thead><tr><th scope="col">Angle of attack</th><th scope="col">Lift coefficient</th><th scope="col">Drag coefficient</th></tr></thead><tbody><tr><td>1°</td><td>0.0679</td><td>0.00212</td></tr><tr><td>11°</td><td>0.8810</td><td>0.0237</td></tr></tbody></table></div><p>At 1°, the flow was nearly symmetric, with weak pressure differences and only slight acceleration over the upper surface, consistent with low lift. At 11°, velocity gradients near the upper surface were much stronger, the pressure difference between surfaces grew, and streamlines curved more sharply, all signs of much higher lift.</p><p>The change in lift with angle matched aerodynamic theory. As expected, the inviscid model under-predicts drag because it ignores friction.</p></section>
+<section id="conclusion"><h2>Conclusion</h2><p>Inviscid modeling captured pressure-driven lift and the effect of angle of attack on flow structure well, making it a useful first-level tool for low-speed attached flow. It should not be used to predict drag.</p></section>
+ <section id="gallery"><h2>Gallery</h2><div class="gal"><button type="button" data-src="assets/images/me356-1.jpg" data-cap="Pressure contour over the NACA 0012"><div class="im"><img src="assets/images/me356-1.jpg" alt="Pressure contour over the NACA 0012" loading="lazy"></div><span class="cap">Pressure contour over the NACA 0012</span></button><button type="button" data-src="assets/images/me356-2.jpg" data-cap="Velocity vectors around the airfoil"><div class="im"><img src="assets/images/me356-2.jpg" alt="Velocity vectors around the airfoil" loading="lazy"></div><span class="cap">Velocity vectors around the airfoil</span></button><button type="button" data-src="assets/images/me356-3.jpg" data-cap="Pressure contour"><div class="im"><img src="assets/images/me356-3.jpg" alt="Pressure contour" loading="lazy"></div><span class="cap">Pressure contour</span></button><button type="button" data-src="assets/images/me356-4.jpg" data-cap="Velocity contour"><div class="im"><img src="assets/images/me356-4.jpg" alt="Velocity contour" loading="lazy"></div><span class="cap">Velocity contour</span></button><button type="button" data-src="assets/images/me356-5.jpg" data-cap="Contour at the higher angle of attack"><div class="im"><img src="assets/images/me356-5.jpg" alt="Contour at the higher angle of attack" loading="lazy"></div><span class="cap">Contour at the higher angle of attack</span></button><button type="button" data-src="assets/images/me356-6.jpg" data-cap="Velocity field at the higher angle of attack"><div class="im"><img src="assets/images/me356-6.jpg" alt="Velocity field at the higher angle of attack" loading="lazy"></div><span class="cap">Velocity field at the higher angle of attack</span></button><button type="button" data-src="assets/images/me356-7.jpg" data-cap="Velocity vectors near the leading edge"><div class="im"><img src="assets/images/me356-7.jpg" alt="Velocity vectors near the leading edge" loading="lazy"></div><span class="cap">Velocity vectors near the leading edge</span></button><button type="button" data-src="assets/images/me356-8.jpg" data-cap="Pressure field at the higher angle of attack"><div class="im"><img src="assets/images/me356-8.jpg" alt="Pressure field at the higher angle of attack" loading="lazy"></div><span class="cap">Pressure field at the higher angle of attack</span></button><button type="button" data-src="assets/images/me356-9.jpg" data-cap="Streamlines around the airfoil"><div class="im"><img src="assets/images/me356-9.jpg" alt="Streamlines around the airfoil" loading="lazy"></div><span class="cap">Streamlines around the airfoil</span></button><button type="button" data-src="assets/images/me356-10.jpg" data-cap="Plot from the Fluent results"><div class="im"><img src="assets/images/me356-10.jpg" alt="Plot from the Fluent results" loading="lazy"></div><span class="cap">Plot from the Fluent results</span></button><button type="button" data-src="assets/images/me356-11.jpg" data-cap="Plot from the Fluent results"><div class="im"><img src="assets/images/me356-11.jpg" alt="Plot from the Fluent results" loading="lazy"></div><span class="cap">Plot from the Fluent results</span></button></div></section>
+ 
+ </div>
+ </div>
+ <div class="pn"><a href="shock.html"><small>← Newer project</small><strong>High-Speed Imaging of Shock–Water Droplet Interactions</strong></a><a class="next" href="me371.html"><small>Older project →</small><strong>Static, Buckling and Drop Analysis of a Bicycle</strong></a></div>
+ </main>
+ <div class="lb" role="dialog" aria-modal="true" aria-label="Image viewer"><button class="x" type="button" aria-label="Close">✕</button><button class="pv" type="button" aria-label="Previous image">‹</button><figure><img alt=""><figcaption></figcaption></figure><button class="nx" type="button" aria-label="Next image">›</button></div>
+ <footer><div class="wrap">
+<div class="fmeta"><p>John Santana Mercedes · Mechanical Engineering, The City College of New York</p><p class="updated">Last updated: December 2026</p></div>
+<div class="btns"><a class="btn" href="assets/documents/John_Santana_Mercedes_Resume.pdf">Resume (PDF)</a><a class="btn solid" href="https://www.linkedin.com/in/john-santana-mercedes-6b061724b/">LinkedIn ↗</a></div>
+</div></footer>
+<script src="assets/js/site.js?v=4ac9e229"></script>
+</body>
+</html>
